@@ -1,0 +1,4 @@
+warung-pos
+*.exe
+*.o
+.vscode/
